@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>Doctor Appointment Navbar</title>
+   <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-con" href="logo.png">
+    
+</head>
+<body>
+    <header>
+        <!-- NAVBAR -->
+      <div class="navbar">
+    <a href="index.html"> <img src="logo.png" alt="logo" class="logo"></a>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="#">Doctors</a></li>
+        <li><a href="#">Services</a></li>
+         <li><a href="#">Appointment</a></li>
+        <li><a href="#">Contact</a></li>
+        
+    </ul>
+
+    <div class="hamburger" onclick="toggleMenu()">☰</div>
+</div>
+
+    </header>
+    <main>
+        <section class="hero">
+    <div class="hero-content">
+        <h1>Welcome to Doctor Appointment</h1>
+        <p>Book your appointment with ease!</p>
+         <a href="#" class="btn">Book Your Appointment </a>
+    </div>
+      
+</section>
+<!-- APPOINTMENT FORM SECTION -->
+<section class="appointment-section">
+
+    <div class="form-container">
+        <h2>Book an Appointment</h2>
+
+        <form>
+
+            <!-- FULL NAME -->
+            <div class="input-box">
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your full name" required>
+            </div>
+
+            <!-- EMAIL -->
+            <div class="input-box">
+                <label>Email Address</label>
+                <input type="email" placeholder="Enter your email" required>
+            </div>
+
+            <!-- DATE -->
+            <div class="input-box">
+                <label>Appointment Date</label>
+                <input type="date" required>
+            </div>
+
+            <!-- BUTTON -->
+            <button type="submit" class="form-btn" >
+                Book Appointment
+            </button>
+
+        </form>
+    </div>
+
+</section>
+       <!-- SERVICES SECTION -->
+<section class="services-section">
+
+    <h2>Our Services</h2>
+    <p>
+        We know managing your health can be stressful, so we have everything in one place!
+    </p>
+
+    <div class="cards">
+
+        <!-- CARD 1 -->
+        <div class="card">
+            <img src="doc1.jpg" alt="Health Care">
+            <div class="card-content">
+                <h3>Health Care</h3>
+                <p><b>Time:</b> 09:00 PM</p>
+                <p><b>Doctor:</b> DR. Ali Hassan</p>
+            </div>
+        </div>
+
+        <!-- CARD 2 -->
+        <div class="card">
+            <img src="doc2.jpg" alt="Dental">
+            <div class="card-content">
+                <h3>Dental</h3>
+                <p><b>Time:</b> 07:00 PM</p>
+                <p><b>Doctor:</b> DR.Hasnain</p>
+            </div>
+        </div>
+
+        <!-- CARD 3 -->
+        <div class="card">
+            <img src="doc3.jpg" alt="OPD">
+            <div class="card-content">
+                <h3>OPD Services</h3>
+                <p><b>Time:</b> 08:00 PM</p>
+                <p><b>Doctor:</b> DR. John Doe</p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    </main>
+     <footer>
+       
+         <!-- Social Media Links -->
+        <div class="footer-links">
+             <ul>
+                <li><a href="#">Home</a></li>
+                    <li><a href="#">Doctor</a></li>
+                    <li><a href="#">Services</a></li>
+                    <li><a href="#">Appointment</a></li>
+                    <li><a href="#">Contact us</a></li>
+                </ul>
+
+        </div>
+       
+       <p>- Copyright text: 'All Rights Reserved ©2026.<p> 
+    </footer>
+    <script>
+function toggleMenu() {
+    const nav = document.getElementById("navLinks");
+    nav.classList.toggle("show");
+}
+</script>
+
+    
+</body>
+</html>
